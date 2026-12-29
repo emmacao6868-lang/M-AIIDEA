@@ -3,15 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mai Mai - Kho video AI</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <title>Mai Mai — Video AI & ý tưởng</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <aside class="sidebar">
-    <a class="brand" href="#" aria-label="Frame">
+    <a class="brand" href="#" aria-label="Mai Mai">
       <span class="brand-mark"><span></span></span>
       <span>MAI MAI</span>
     </a>
@@ -24,7 +21,7 @@
       </button>
       <button class="nav-item active" data-filter="all">
         <svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"/></svg>
-        <span>Tất cả ý tưởng</span>
+        <span>Tất cả</span>
         <span class="count" id="allCount">0</span>
       </button>
       <button class="nav-item" data-filter="favorites">
@@ -39,7 +36,7 @@
       </button>
       <button class="nav-item" data-filter="filming">
         <svg viewBox="0 0 24 24"><path d="M4 7h11v10H4zm11 3 5-3v8l-5-3z"/></svg>
-        <span>Đang quay</span>
+        <span>Đang làm</span>
         <span class="count" id="filmingCount">0</span>
       </button>
       <button class="nav-item" data-filter="done">
@@ -50,10 +47,6 @@
     </nav>
 
     <div class="sidebar-bottom">
-      <button class="nav-item" id="settingsBtn">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12l2-2-2-4-3 1-2-2V2h-4v3L8 7 5 6l-2 4 2 2-2 2 2 4 3-1 2 2v3h4v-3l2-2 3 1 2-4z"/></svg>
-        <span>Cài đặt</span>
-      </button>
       <div class="profile">
         <div class="avatar">MM</div>
         <div>
@@ -72,8 +65,7 @@
       </button>
       <div class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
-        <input id="searchInput" type="search" placeholder="Tìm kiếm ý tưởng...">
-        <kbd>⌘ K</kbd>
+        <input id="searchInput" type="search" placeholder="Tìm trong kho của Mai...">
       </div>
       <button class="upload-button" id="openUpload">
         <span>↑</span>
@@ -86,10 +78,17 @@
     </header>
 
     <section class="content">
+      <section class="publication-hero">
+        <div class="hero-mark">MM</div>
+        <p class="eyebrow">VIDEO AI · SÁNG TẠO MỖI NGÀY</p>
+        <h1>Góc nhỏ của Mai Mai</h1>
+        <p class="hero-description">Lưu lại những ý tưởng hay, video AI ngắn và những điều mình muốn chia sẻ.</p>
+        <button class="hero-cta" id="exploreIdeas">Khám phá bộ sưu tập <span>↓</span></button>
+      </section>
       <div class="page-heading">
         <div>
-          <p class="eyebrow">KHO Ý TƯỞNG</p>
-          <h1 id="pageTitle">Tất cả ý tưởng</h1>
+          <p class="eyebrow">TỪ MAI MAI</p>
+          <h2 id="pageTitle">Bài viết mới nhất</h2>
         </div>
         <div class="view-actions">
           <button class="icon-button active" data-view="grid" aria-label="Lưới">

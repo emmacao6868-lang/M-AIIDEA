@@ -207,7 +207,7 @@ document.querySelectorAll(".nav-item[data-filter]").forEach((button) => {
     document.querySelectorAll(".nav-item[data-filter]").forEach(b => b.classList.remove("active"));
     button.classList.add("active");
     activeFilter = button.dataset.filter;
-    const titles = { all: "Tất cả ý tưởng", videos: "Video AI", favorites: "Yêu thích", draft: "Bản nháp", filming: "Đang quay", done: "Hoàn thành" };
+    const titles = { all: "Bài viết mới nhất", videos: "Video AI", favorites: "Yêu thích", draft: "Bản nháp", filming: "Đang làm", done: "Đã hoàn thành" };
     pageTitle.textContent = titles[activeFilter];
     document.querySelector(".sidebar").classList.remove("open");
     render();
@@ -313,6 +313,9 @@ document.getElementById("sortButton").addEventListener("click", () => {
   render();
 });
 document.getElementById("menuButton").addEventListener("click", () => document.querySelector(".sidebar").classList.toggle("open"));
+document.getElementById("exploreIdeas").addEventListener("click", () => {
+  document.getElementById("pageTitle").scrollIntoView({ behavior: "smooth", block: "center" });
+});
 const uploadForm = document.getElementById("uploadForm");
 const videoFile = document.getElementById("videoFile");
 const dropzone = document.getElementById("dropzone");
